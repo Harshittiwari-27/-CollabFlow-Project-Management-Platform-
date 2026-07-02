@@ -1,0 +1,6 @@
+{
+  "name": "CollabFlow",
+  "description": "A premium, collaborative project management platform inspired by Trello, Linear, and Asana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

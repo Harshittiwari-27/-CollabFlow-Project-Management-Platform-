@@ -1,0 +1,435 @@
+{
+  "users": [
+    {
+      "id": "user_demo_admin",
+      "name": "Sarah Jenkins",
+      "email": "sarah@collabflow.io",
+      "passwordHash": "$2a$10$W23MAsb8pbe8GZ7pLre8p.OAt4.V0R7xT8lH.C1gG8H9l.O7R0h2q",
+      "createdAt": "2026-06-17T17:13:07.819Z"
+    },
+    {
+      "id": "user_demo_member",
+      "name": "Marcus Chen",
+      "email": "marcus@collabflow.io",
+      "passwordHash": "$2a$10$W23MAsb8pbe8GZ7pLre8p.OAt4.V0R7xT8lH.C1gG8H9l.O7R0h2q",
+      "createdAt": "2026-06-18T17:13:07.819Z"
+    },
+    {
+      "id": "user_kufmjhsmt",
+      "name": "harsh",
+      "email": "027harshittiwari@gmail.com",
+      "passwordHash": "$2b$10$4.i2QuHFejC3nkS4CVRX2OACh2vmKd24zOqMOgHPE6k52rSMs.Z1i",
+      "createdAt": "2026-07-02T17:15:48.474Z"
+    }
+  ],
+  "workspaces": [
+    {
+      "id": "ws_design_studio",
+      "name": "Acme Design Studio",
+      "ownerId": "user_demo_admin",
+      "members": [
+        {
+          "id": "user_demo_admin",
+          "name": "Sarah Jenkins",
+          "email": "sarah@collabflow.io",
+          "role": "Owner"
+        },
+        {
+          "id": "user_demo_member",
+          "name": "Marcus Chen",
+          "email": "marcus@collabflow.io",
+          "role": "Member"
+        }
+      ],
+      "createdAt": "2026-06-17T17:13:07.819Z"
+    },
+    {
+      "id": "ws_rbgqr2j1l",
+      "name": "harsh's Workspace",
+      "ownerId": "user_kufmjhsmt",
+      "members": [
+        {
+          "id": "user_kufmjhsmt",
+          "name": "harsh",
+          "email": "027harshittiwari@gmail.com",
+          "role": "Owner"
+        }
+      ],
+      "createdAt": "2026-07-02T17:15:48.481Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_branding",
+      "workspaceId": "ws_design_studio",
+      "name": "CollabFlow Brand Identity",
+      "description": "Modern visual assets, logo guidelines, and brand system.",
+      "color": "#40674D",
+      "createdAt": "2026-06-22T17:13:07.819Z"
+    },
+    {
+      "id": "proj_mobile_app",
+      "workspaceId": "ws_design_studio",
+      "name": "Mobile App Development",
+      "description": "Building the iOS & Android collaborative dashboards.",
+      "color": "#D9A35F",
+      "createdAt": "2026-06-24T17:13:07.819Z"
+    },
+    {
+      "id": "proj_8otvyg7au",
+      "workspaceId": "ws_rbgqr2j1l",
+      "name": "work",
+      "description": "",
+      "color": "#3b82f6",
+      "createdAt": "2026-07-02T17:17:43.643Z"
+    },
+    {
+      "id": "proj_gtxy1ne3p",
+      "workspaceId": "ws_rbgqr2j1l",
+      "name": "go green ",
+      "description": "",
+      "color": "#ef4444",
+      "createdAt": "2026-07-02T17:26:58.215Z"
+    },
+    {
+      "id": "proj_szr3dcyoh",
+      "workspaceId": "ws_rbgqr2j1l",
+      "name": "jungle book ",
+      "description": "",
+      "color": "#14b8a6",
+      "createdAt": "2026-07-02T17:32:33.921Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_1",
+      "projectId": "proj_branding",
+      "workspaceId": "ws_design_studio",
+      "title": "Draft logo typography concepts",
+      "description": "Explore serif and geometric sans-serif fonts for the main logo.",
+      "column": "todo",
+      "priority": "high",
+      "assigneeId": "user_demo_admin",
+      "dueDate": "2026-07-07",
+      "createdAt": "2026-06-28T17:13:07.819Z"
+    },
+    {
+      "id": "task_2",
+      "projectId": "proj_branding",
+      "workspaceId": "ws_design_studio",
+      "title": "Finalize study system color palette",
+      "description": "Confirm hex values for forest green and sand gold shades.",
+      "column": "in_progress",
+      "priority": "medium",
+      "assigneeId": "user_demo_member",
+      "dueDate": "2026-07-04",
+      "createdAt": "2026-06-29T17:13:07.819Z"
+    },
+    {
+      "id": "task_3",
+      "projectId": "proj_mobile_app",
+      "workspaceId": "ws_design_studio",
+      "title": "Design navigation flow and transitions",
+      "description": "Create elegant, lag-free slide transitions and side sheets.",
+      "column": "review",
+      "priority": "high",
+      "assigneeId": "user_demo_admin",
+      "dueDate": "2026-07-03",
+      "createdAt": "2026-06-27T17:13:07.819Z"
+    },
+    {
+      "id": "task_4",
+      "projectId": "proj_mobile_app",
+      "workspaceId": "ws_design_studio",
+      "title": "Integrate drag and drop gesture library",
+      "description": "Implement interactive lists for Todo, In Progress, Review, and Done columns.",
+      "column": "done",
+      "priority": "low",
+      "assigneeId": "user_demo_member",
+      "dueDate": "2026-07-01",
+      "createdAt": "2026-06-26T17:13:07.819Z"
+    },
+    {
+      "id": "task_smqdd6wfm",
+      "projectId": "proj_8otvyg7au",
+      "workspaceId": "ws_rbgqr2j1l",
+      "title": "do the gym ",
+      "description": "",
+      "column": "todo",
+      "priority": "medium",
+      "createdAt": "2026-07-02T17:26:13.025Z"
+    },
+    {
+      "id": "task_kspqjgrgg",
+      "projectId": "proj_8otvyg7au",
+      "workspaceId": "ws_rbgqr2j1l",
+      "title": "from today",
+      "description": "",
+      "column": "done",
+      "priority": "medium",
+      "createdAt": "2026-07-02T17:26:38.376Z"
+    },
+    {
+      "id": "task_fnmdzdhxv",
+      "projectId": "proj_gtxy1ne3p",
+      "workspaceId": "ws_rbgqr2j1l",
+      "title": "safe work and researches ",
+      "description": "",
+      "column": "done",
+      "priority": "medium",
+      "createdAt": "2026-07-02T17:27:11.340Z"
+    },
+    {
+      "id": "task_25ssotvee",
+      "projectId": "proj_gtxy1ne3p",
+      "workspaceId": "ws_rbgqr2j1l",
+      "title": "we have to do the task ",
+      "description": "",
+      "column": "done",
+      "priority": "medium",
+      "createdAt": "2026-07-02T17:27:22.930Z"
+    },
+    {
+      "id": "task_hekuz9860",
+      "projectId": "proj_szr3dcyoh",
+      "workspaceId": "ws_rbgqr2j1l",
+      "title": "the day 1",
+      "description": "",
+      "column": "review",
+      "priority": "medium",
+      "createdAt": "2026-07-02T17:34:07.376Z"
+    },
+    {
+      "id": "task_yoswxo0e2",
+      "projectId": "proj_szr3dcyoh",
+      "workspaceId": "ws_rbgqr2j1l",
+      "title": "day2",
+      "description": "",
+      "column": "todo",
+      "priority": "medium",
+      "createdAt": "2026-07-02T17:34:14.353Z"
+    },
+    {
+      "id": "task_ld11xx1nh",
+      "projectId": "proj_szr3dcyoh",
+      "workspaceId": "ws_rbgqr2j1l",
+      "title": "day 3",
+      "description": "",
+      "column": "done",
+      "priority": "medium",
+      "createdAt": "2026-07-02T17:34:19.876Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "comm_1",
+      "taskId": "task_2",
+      "userId": "user_demo_admin",
+      "userName": "Sarah Jenkins",
+      "text": "The green hue should be very calming, almost like deep forest foliage. Let's aim for #40674D.",
+      "createdAt": "2026-06-30T17:13:07.819Z"
+    },
+    {
+      "id": "comm_2",
+      "taskId": "task_2",
+      "userId": "user_demo_member",
+      "userName": "Marcus Chen",
+      "text": "Agreed. Adding the gold #D9A35F contrast gives it an exquisite, premium aesthetic.",
+      "createdAt": "2026-07-01T05:13:07.819Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_1",
+      "userId": "user_demo_admin",
+      "text": "Marcus Chen moved 'Integrate drag and drop gesture library' to Done.",
+      "read": false,
+      "createdAt": "2026-07-02T13:13:07.819Z"
+    },
+    {
+      "id": "notif_2",
+      "userId": "user_demo_admin",
+      "text": "Marcus Chen commented on 'Finalize study system color palette'.",
+      "read": true,
+      "createdAt": "2026-07-01T05:13:07.819Z"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act_1",
+      "workspaceId": "ws_design_studio",
+      "userId": "user_demo_member",
+      "userName": "Marcus Chen",
+      "text": "moved 'Integrate drag and drop gesture library' to Done",
+      "createdAt": "2026-07-02T13:13:07.819Z"
+    },
+    {
+      "id": "act_2",
+      "workspaceId": "ws_design_studio",
+      "userId": "user_demo_member",
+      "userName": "Marcus Chen",
+      "text": "added a comment to 'Finalize study system color palette'",
+      "createdAt": "2026-07-01T05:13:07.819Z"
+    },
+    {
+      "id": "act_3",
+      "workspaceId": "ws_design_studio",
+      "userId": "user_demo_admin",
+      "userName": "Sarah Jenkins",
+      "text": "assigned 'Design navigation flow and transitions' to herself",
+      "createdAt": "2026-06-29T17:13:07.819Z"
+    },
+    {
+      "id": "act_jidgyzkht",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "system",
+      "userName": "System",
+      "text": "created a new project: work",
+      "createdAt": "2026-07-02T17:17:43.646Z"
+    },
+    {
+      "id": "act_rqm98j61z",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "user_kufmjhsmt",
+      "userName": "harsh",
+      "text": "created task \"do the gym \"",
+      "createdAt": "2026-07-02T17:26:13.035Z"
+    },
+    {
+      "id": "act_g4mcxsc76",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "user_kufmjhsmt",
+      "userName": "harsh",
+      "text": "created task \"from today\"",
+      "createdAt": "2026-07-02T17:26:38.382Z"
+    },
+    {
+      "id": "act_mcmpngf67",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "user_kufmjhsmt",
+      "userName": "harsh",
+      "text": "moved task \"from today\" from in_progress to review",
+      "createdAt": "2026-07-02T17:26:45.960Z"
+    },
+    {
+      "id": "act_iefpzio4o",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "system",
+      "userName": "System",
+      "text": "created a new project: go green ",
+      "createdAt": "2026-07-02T17:26:58.220Z"
+    },
+    {
+      "id": "act_pmgr9k9zr",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "user_kufmjhsmt",
+      "userName": "harsh",
+      "text": "created task \"safe work and researches \"",
+      "createdAt": "2026-07-02T17:27:11.346Z"
+    },
+    {
+      "id": "act_nh96cvpmq",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "user_kufmjhsmt",
+      "userName": "harsh",
+      "text": "created task \"we have to do the task \"",
+      "createdAt": "2026-07-02T17:27:22.935Z"
+    },
+    {
+      "id": "act_3mz46s68d",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "user_kufmjhsmt",
+      "userName": "harsh",
+      "text": "moved task \"safe work and researches \" from todo to in_progress",
+      "createdAt": "2026-07-02T17:27:27.046Z"
+    },
+    {
+      "id": "act_y18k704uc",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "system",
+      "userName": "System",
+      "text": "created a new project: jungle book ",
+      "createdAt": "2026-07-02T17:32:33.937Z"
+    },
+    {
+      "id": "act_48ut262dl",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "user_kufmjhsmt",
+      "userName": "harsh",
+      "text": "moved task \"we have to do the task \" from todo to done",
+      "createdAt": "2026-07-02T17:32:39.013Z"
+    },
+    {
+      "id": "act_awg1kpkm7",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "user_kufmjhsmt",
+      "userName": "harsh",
+      "text": "moved task \"safe work and researches \" from in_progress to done",
+      "createdAt": "2026-07-02T17:32:42.905Z"
+    },
+    {
+      "id": "act_9tvh32v33",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "user_kufmjhsmt",
+      "userName": "harsh",
+      "text": "moved task \"from today\" from review to done",
+      "createdAt": "2026-07-02T17:33:59.001Z"
+    },
+    {
+      "id": "act_2rs9hsnuf",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "user_kufmjhsmt",
+      "userName": "harsh",
+      "text": "created task \"the day 1\"",
+      "createdAt": "2026-07-02T17:34:07.387Z"
+    },
+    {
+      "id": "act_a4b2n9a3l",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "user_kufmjhsmt",
+      "userName": "harsh",
+      "text": "created task \"day2\"",
+      "createdAt": "2026-07-02T17:34:14.362Z"
+    },
+    {
+      "id": "act_4r5d5ue01",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "user_kufmjhsmt",
+      "userName": "harsh",
+      "text": "created task \"day 3\"",
+      "createdAt": "2026-07-02T17:34:19.885Z"
+    },
+    {
+      "id": "act_6b7iu709t",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "user_kufmjhsmt",
+      "userName": "harsh",
+      "text": "moved task \"the day 1\" from todo to in_progress",
+      "createdAt": "2026-07-02T17:34:23.346Z"
+    },
+    {
+      "id": "act_e5eb2zx9p",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "user_kufmjhsmt",
+      "userName": "harsh",
+      "text": "moved task \"day 3\" from todo to review",
+      "createdAt": "2026-07-02T17:34:26.834Z"
+    },
+    {
+      "id": "act_pt3sas049",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "user_kufmjhsmt",
+      "userName": "harsh",
+      "text": "moved task \"day 3\" from review to done",
+      "createdAt": "2026-07-02T17:35:04.192Z"
+    },
+    {
+      "id": "act_6cditksrp",
+      "workspaceId": "ws_rbgqr2j1l",
+      "userId": "user_kufmjhsmt",
+      "userName": "harsh",
+      "text": "moved task \"the day 1\" from in_progress to review",
+      "createdAt": "2026-07-02T17:35:07.159Z"
+    }
+  ]
+}
